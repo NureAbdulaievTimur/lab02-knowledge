@@ -1,0 +1,19 @@
+[project]
+name = "kb-agent"
+version = "0.1.0"
+description = "Knowledge-base AI agent with Obsidian vault and Chroma vector store"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb",
+    "google-genai",
+    "python-dotenv",
+    "python-frontmatter",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
